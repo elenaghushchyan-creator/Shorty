@@ -1,0 +1,35 @@
+﻿<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">Shorty</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+
+            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home
+            </NavLink>
+            <NavLink class="nav-link" href="create-url" Match="NavLinkMatch.All">
+                <span  aria-hidden="true"></span> Create Link
+            </NavLink>
+           
+            <NavLink class="nav-link" href="update-link" Match="NavLinkMatch.All">
+                <span aria-hidden="true"></span> Change Link
+            </NavLink>
+            <NavLink class="nav-link" href="shorties-history" Match="NavLinkMatch.All">
+                <span aria-hidden="true"></span> History
+            </NavLink>
+            <NavLink class="nav-link" href="top-links" Match="NavLinkMatch.All">
+                <span aria-hidden="true"></span> Top Links
+            </NavLink>
+            <NavLink class="nav-link" href="admin" Match="NavLinkMatch.All">
+                <span aria-hidden="true"></span> Admin Panel
+            </NavLink>
+        </div>
+    </nav>
+</div>
+
